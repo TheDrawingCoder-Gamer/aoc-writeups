@@ -70,3 +70,10 @@ def part2(input: Set[Vec2[Int]]): Int =
     else step(inaccessibleIn, acc + accessibleIn.size)
   step(input, 0)
 ```
+
+@:benchmarkSection {
+    overrideP1 = ms
+    overrideP2 = ms
+}
+
+@:solution

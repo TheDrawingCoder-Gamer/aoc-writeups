@@ -1550,5 +1550,65 @@ object JSBenches {
       unit = Some(TimeUnit.NANOSECONDS),
       convertTo = Some(TimeUnit.MILLISECONDS)
     ),
+    "day1y2025p1" -> BenchmarkTiming(
+      mean = 5758292.6643109545d,
+      error = 10122.535859409416d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day1y2025p2" -> BenchmarkTiming(
+      mean = 5794457.466192171d,
+      error = 22068.44745640258d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p1" -> BenchmarkTiming(
+      mean = 215050823.875d,
+      error = 2470619.1312284493d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p2" -> BenchmarkTiming(
+      mean = 883460595d,
+      error = 16402319.549071489d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p1" -> BenchmarkTiming(
+      mean = 1207980.8945371776d,
+      error = 3514.9437768439143d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p2" -> BenchmarkTiming(
+      mean = 2902899.810826889d,
+      error = 8565.934561258553d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p1" -> BenchmarkTiming(
+      mean = 27707951.02222222d,
+      error = 141216.35007011934d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p2" -> BenchmarkTiming(
+      mean = 741456703.8571428d,
+      error = 91596108.68753156d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p1" -> BenchmarkTiming(
+      mean = 702278.578134464d,
+      error = 1247.832684473386d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p2" -> BenchmarkTiming(
+      mean = 624036.1955930359d,
+      error = 1458.4248093862168d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),
   ).map { case (k, v) => (k + "platjs", v) }
 }

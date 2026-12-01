@@ -110,3 +110,10 @@ def part2(input: List[(Long, Long)]): Long =
     Iterator.range(l, r).filter(invalidP2).sum
   .sum
 ```
+
+@:benchmarkSection {
+    overrideP1 = ms
+    overrideP2 = ms
+}
+
+@:solution

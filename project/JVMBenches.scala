@@ -1580,5 +1580,65 @@ object JVMBenches {
       unit = Some(TimeUnit.NANOSECONDS),
       convertTo = Some(TimeUnit.MILLISECONDS)
     ),
+    "day1y2025p1" -> BenchmarkTiming(
+      mean = 2620098.2246520873d,
+      error = 100067.5934332891d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day1y2025p2" -> BenchmarkTiming(
+      mean = 3324029.0920770876d,
+      error = 16117.161414504099d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p1" -> BenchmarkTiming(
+      mean = 6.320395332E7d,
+      error = 235362.62544407244d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p2" -> BenchmarkTiming(
+      mean = 4.116504456923077E8d,
+      error = 2803813.629107265d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p1" -> BenchmarkTiming(
+      mean = 972572.0514950167d,
+      error = 25433.475512857996d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p2" -> BenchmarkTiming(
+      mean = 2673537.3955823295d,
+      error = 76805.24412073336d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p1" -> BenchmarkTiming(
+      mean = 8131834.741144414d,
+      error = 26749.3798426301d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p2" -> BenchmarkTiming(
+      mean = 1.6967494686206895E8d,
+      error = 868281.1743365595d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p1" -> BenchmarkTiming(
+      mean = 539883.8641114982d,
+      error = 16817.074967089553d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p2" -> BenchmarkTiming(
+      mean = 490419.517397882d,
+      error = 12254.001182222619d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),
   ).map { case (k, v) => (k + "platjvm", v) }
 }

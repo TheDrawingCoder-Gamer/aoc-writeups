@@ -1556,5 +1556,65 @@ object NativeBenches {
       unit = Some(TimeUnit.NANOSECONDS),
       convertTo = Some(TimeUnit.MILLISECONDS)
     ),
+    "day1y2025p1" -> BenchmarkTiming(
+      mean = 4622798.949758454d,
+      error = 14791.761699476247d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day1y2025p2" -> BenchmarkTiming(
+      mean = 4633777.11307768d,
+      error = 14809.989586230968d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p1" -> BenchmarkTiming(
+      mean = 1.4496061377142859E8d,
+      error = 2049688.4762140096d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day2y2025p2" -> BenchmarkTiming(
+      mean = 9.283515286666666E8d,
+      error = 1.176396611235452E8d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p1" -> BenchmarkTiming(
+      mean = 2601016.5543288784d,
+      error = 10205.786854697633d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day3y2025p2" -> BenchmarkTiming(
+      mean = 6448129.851902174d,
+      error = 42724.748640057325d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p1" -> BenchmarkTiming(
+      mean = 1.611743735451505E7d,
+      error = 163808.68091124654d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day4y2025p2" -> BenchmarkTiming(
+      mean = 3.875045602307692E8d,
+      error = 5486892.893589469d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p1" -> BenchmarkTiming(
+      mean = 668896.9524536532d,
+      error = 798.7253884491055d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),    
+    "day5y2025p2" -> BenchmarkTiming(
+      mean = 632781.8519281719d,
+      error = 3217.556430791496d,
+      unit = Some(TimeUnit.NANOSECONDS),
+      convertTo = Some(TimeUnit.MILLISECONDS)
+    ),
   ).map { case (k, v) => (k + "platnative", v) }
 }

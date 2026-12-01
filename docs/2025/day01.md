@@ -142,3 +142,10 @@ def part2(input: List[(Boolean, Int)]): Int =
       (newValue, passZero + passV)
   ._2
 ```
+
+@:benchmarkSection {
+    overrideP1 = us
+    overrideP2 = us
+}
+
+@:solution

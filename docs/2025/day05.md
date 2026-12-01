@@ -100,3 +100,10 @@ def part2(input: Input): Long =
 
 If you're interested in a solution using only the Scala 3 standard library, see the [Scala Center Writeup](https://scalacenter.github.io/scala-advent-of-code/2025/puzzles/day05)
 I did
+
+@:benchmarkSection {
+    overrideP1 = us
+    overrideP2 = us
+}
+
+@:solution

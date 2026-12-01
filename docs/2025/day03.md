@@ -93,3 +93,10 @@ def maxBankP2(bank: List[Int], batteries: Int): Long =
 
 def part2(input: List[List[Int]]): Long = input.map(maxBankP2(_, 12)).sum
 ```
+
+@:benchmarkSection {
+    overrideP1 = us
+    overrideP2 = us
+}
+
+@:solution

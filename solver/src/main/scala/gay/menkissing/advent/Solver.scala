@@ -167,6 +167,15 @@ object Solver:
       25
     )
 
+  private val solutions2025: SolutionMap =
+    solutionMap(2025,
+      1,
+      2,
+      3,
+      4,
+      5
+    )
+
   private val solutions: Map[String, SolutionMap] =
     Map(
       "2015" -> solutions2015,
@@ -174,7 +183,8 @@ object Solver:
       "2021" -> solutions2021,
       "2022" -> solutions2022,
       "2023" -> solutions2023,
-      "2024" -> solutions2024
+      "2024" -> solutions2024,
+      "2025" -> solutions2025
     )
   def paddedDay(day: Int): String =
     if (day < 10) s"0$day" else day.toString
