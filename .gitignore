@@ -12,3 +12,5 @@ node_modules
 .bloop
 metals.sbt
 .vscode
+
+hs_err*
