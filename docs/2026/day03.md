@@ -29,7 +29,8 @@ def testForSquares(grid: Grid[Boolean], at: Vec2[Int]): Int =
     // Find all points along the current x line with a point
     val distances = (at.x + 1 until grid.width).filter(x => grid(x, at.y)).map(_ - at.x)
     distances.count: distance =>
-      // then count the amount of THOSE points that have matching square corners (all same distance)
+      // then count the amount of THOSE points that have matching square corners
+      // (all same distance)
       grid.getOrElse(at.x, at.y + distance, false)
       && grid.getOrElse(at.x + distance, at.y + distance, false)
 ```
@@ -61,7 +62,9 @@ The distance filtering above doesn't really work (I'm sure if you tried you coul
 Enough beating around the bush, here's the part 2 test for squares function:
 
 ```scala 3
-def testForSquaresP2(grid: Grid[Boolean], at: Vec2[Int], validRotations: List[Vec2[Int]]): Int =
+def testForSquaresP2(grid: Grid[Boolean],
+                    at: Vec2[Int],
+                    validRotations: List[Vec2[Int]]): Int =
   def testRotation(v: Vec2[Int]): Boolean =
     // first corner clockwise from start
     grid.getOrElse(at + v, false)
@@ -120,7 +123,9 @@ def part1(input: Grid[Boolean]): Int =
   ((0 until input.width).toList, (0 until input.height).toList)
     .mapN((x, y) => testForSquares(input, Vec2(x, y))).sum
 
-def testForSquaresP2(grid: Grid[Boolean], at: Vec2[Int], validRotations: List[Vec2[Int]]): Int =
+def testForSquaresP2(grid: Grid[Boolean],
+                    at: Vec2[Int],
+                    validRotations: List[Vec2[Int]]): Int =
   def testRotation(v: Vec2[Int]): Boolean =
     // first corner clockwise from start
     grid.getOrElse(at + v, false)

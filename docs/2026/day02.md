@@ -43,7 +43,10 @@ def part1(input: String): Int =
     case ((cur, distance), target) =>
       val curIdx = cycle.indexOf(cur)
       val nextIdx = cycle.indexOf(target)
-      val movement = if curIdx == nextIdx then cycle.length else (curIdx - curIdx) rem cycle.length
+      val movement = 
+        if curIdx == nextIdx
+        then cycle.length
+        else (curIdx - curIdx) rem cycle.length
       (target, distance + movement)
   ._2
 ```
@@ -78,9 +81,11 @@ def part2(input: String): Int =
       val idx = cycle.indexOf(cur)
       val (nextTarget, added) =
         (0 until cycle.length)
-          // returns a seq of (Char, Int) where Int is the distance it will take, and it's in descending order already
+          // returns a seq of (Char, Int) where Int is the distance it will take,
+          // and it's in descending order already
           .map(it => (cycle((idx - it) rem cycle.length), cycle.length - it))
-          // then, get the first (one that moves the most) that still has a value in the freq map
+          // then, get the first (one that moves the most)
+          // that still has a value in the freq map
           .find: (c, _) =>
             freq.contains(c)
           .get
@@ -107,7 +112,10 @@ def part1(input: String): Int =
     case ((cur, distance), target) =>
       val curIdx = cycle.indexOf(cur)
       val nextIdx = cycle.indexOf(target)
-      val movement = if curIdx == nextIdx then cycle.length else (curIdx - curIdx) rem cycle.length
+      val movement = 
+        if curIdx == nextIdx
+        then cycle.length
+        else (curIdx - curIdx) rem cycle.length
       (target, distance + movement)
   ._2
 
